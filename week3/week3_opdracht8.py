@@ -1,0 +1,2 @@
+# ik dacht er komt goed maar ik let niet echt op dat er twee if staat dus er komen voldoende en goede als je probeerde
+#hij print voldoende en goed omdat ze twee lose regels van if zijn en 8 past in beide
