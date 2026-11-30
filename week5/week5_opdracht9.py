@@ -1,2 +1,3 @@
 namen = ['Anna', 'Bram', 'Cas']
-print(namen)
+for i in range (len(namen)):
+    print(namen[i])
