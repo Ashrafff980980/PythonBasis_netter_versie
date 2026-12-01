@@ -3,12 +3,14 @@ class Persoon:
         self.naam = naam
         self.leeftijd = leeftijd
 
-        def begroet (self):
-            print(f"hoi,ik ben {self.naam} en ik ben {self.leeftijd}jaar oud")
+
+    def begroet (self):
+        print(f"hoi,ik ben {self.naam} en ik ben {self.leeftijd}jaar oud")
+
 
 persoon1=Persoon("Ashraf",17)
 print(persoon1.naam)
-Persoon.begroet()
+persoon1.begroet()
 print(persoon1.leeftijd)
 persoon2=Persoon("solaiman",16)
 print(persoon2.naam)
