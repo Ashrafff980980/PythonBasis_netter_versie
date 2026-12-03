@@ -8,7 +8,8 @@ def creer_klanten():
          klant(5,"ashraf5","0618283919"),
     ]
     return klanten
-klanten_lijst = creer_klanten()
-
+if __name__ == "__main__":
+    #deze kan je alleen doen in deze bestand en niet in andere als je gaat importeren
+    klanten_lijst = creer_klanten()
 for klanten in klanten_lijst:
     print(klanten)
